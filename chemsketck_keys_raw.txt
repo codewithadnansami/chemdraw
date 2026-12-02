@@ -1,0 +1,713 @@
+--- Page 108 ---
+Calculating Macroscopic Properties
+ ACD/ChemSketch User’s Guide 102
+11.4.6 Distribution of the Surface Tension Prediction Error
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+-12 -8 -4 0 4 8 12
+Vertical scale: Number of Tested Structures
+Horizontal scale: ACD/Surface Tension Estimation Error
+Number of tested structures: 432
+st20exp = 0.998(±0.018) st20calc + 0.08(±0.53) R=0.934720, StD=2.84
+11.4.7 Distribution of the Dielectric Constant (Permittivity) Estimation Error
+0
+5
+10
+15
+20
+25
+30
+-0.25 -0.125 0 0.125 0.25
+Vertical scale: Number of Tested Structures
+Horizontal scale: Dielectric constant (Permittivity) Estimation Error
+Number of tested structures: 85
+Note: Derived only for hydrocarbons
+εexp = 1.005(0.033)εexp – 0.013(0.072) R=0.9588, StD=0.079
+--- Page 109 ---
+ ACD/ChemSketch User's Guide 103
+12. Special Function Keys
+12.1 Objectives
+The ChemSketch window is an extremely versatile molecular structure input editor.  For this reason,
+several ACD software items are now accessible as single buttons from the ChemSketch interface.
+This chapter describes two special add-on modules which can also be accessed from the
+ChemSketch interface.  ACD/Tautomers is now included with both ACD/ChemSketch commercial
+and freeware; and ACD/Dictionary is available only with the ACD/ChemSketch commercial software.
+12.2 Tautomers
+ For certain compounds, there is a mixture of two or more structurally distinct forms which exist in
+rapid equilibrium in solution.  In most cases, tautomers result from a form of proton transfer.
+ACD/Tautomers is designed to generate the most reasonable tautomeric forms of drawn organic
+structures. It is available as the Check Tautomeric Form command through the Tools menu or as
+a button 
+ .
+ The possibility of the alternative tautomeric forms should always be carefully considered, if the
+drawn organic structure contains two or more double or triple bonds conjugated with or attached to
+oxygen, nitrogen, sulfur or other heteroatoms. The current ACD/Tautomers algorithm provides only
+the suggested tautomeric forms, but not necessarily the correct forms. Consult other sources of
+information to make a final decision.
+ The ACD/Tautomers algorithm does not proceed with the following classes of chemical structures:
+• structures containing metal atoms;
+• structures containing charged atoms, other than the non-ionic derivatives of IV-valent nitrogen
+(+) bonded to oxygen (-);
+• structures containing elements in their non-typical valence;
+• structures with coordinating bonds; and
+• structures containing more than 255 atoms.
+ Now we are going to try this option on the illustrative example:
+1. Using the above technique draw the following structure:
+NH
+N
+NO
+O
+2. Select the structure (use the Select/Move tool 
+ ), click the Check Tautomeric Forms
+button 
+  on the Top toolbar.  The program starts generating and checking tautomeric forms of
+--- Page 110 ---
+Special Function Keys
+ ACD/ChemSketch User’s Guide 104
+the drawn structure and when the process is finished, the following dialog box is displayed:
+3. To browse through all of the generated structures, click on the Next >> or << Prev. buttons.
+4. To replace the drawn structure with the currently displayed structure, click the Replace button.
+12.2.1 Examples
+ Here are a few “classic” types of tautomerism which you can try out with the Tautomers button in
+the ChemSketch Window.
+Keto-Enol Tautomerism
+CH3
+H O
+CH3CH3
+CH3
+OH
+CH3CH3
+Phenol-keto Tautomerism
+OH O
+H
+H
+--- Page 111 ---
+Special Function Keys
+ ACD/ChemSketch User’s Guide 105
+Heterocyclic ring Tautomerism
+N
+H
+O
+N
+OH
+Nitro-aci form Tautomerism
+N+O
+O-
+CH3
+CH3
+H
+N+OH
+O-
+CH3
+CH3
+Nitroso-oxime Tautomerism
+CH3
+H
+N
+OCH3 CH3
+N
+OHCH3
+Imine-Enamine Tautomerism
+NCH3
+CH3
+CH3
+CH3
+H
+NHCH3
+CH3
+CH3
+CH3
+12.2.2 Mistakes in the Chemical Literature
+ Chemical structures are frequently drawn incorrectly and tautomeric forms are ignored.
+ All of the structures below have been taken from respected publications.  Many contain errors or
+have ambiguous assignment of tautomeric forms under the experimental conditions described.
+With ACD/Tautomers, you no longer run the risk of overlooking a common tautomeric form for the
+compound for which you are trying to interpret observed data, running ACD predictions on (such as
+pKa) or plan to publish on.
+ Questionable Structures from Various Publications
+N
+NH
+N
+N
+H
+S
+NH2 N
+N
+H
+N
+N
+SH
+N
+N N H
+N
+OH N
+N
+N
+N NH2
+OH
+OH
+OH
+Thioguanine
+(antineoplastic)
+4 possible forms
+6-Mercaptopurine
+(antineoplastic)
+5 possible forms
+Allopurinol (antiurolithic)
+5 possible forms
+Leucopterin
+3 possible forms
+--- Page 112 ---
+Special Function Keys
+ ACD/ChemSketch User’s Guide 106
+ Questionable Structures from Various Publications
+N
+O
+OH
+Cl N
+S
+SH
+N
+O
+O
+NH2
+N
+N SH
+CH3
+Chlorzoxazone
+(skeletal muscle
+relaxant)
+2 possible forms
+2-Mercaptobenzothiazole
+2 possible forms
+Pemoline
+(CNS stimulant)
+2 possible forms
+Methimazole
+(antihyperthyroid)
+2 possible forms
+N
+N
+N
+H
+NH2
+N
+N
+N
+NHNH2
+SH
+NH2
+S O
+O
+N+ OH
+O-
+CH3
+Amitrole (herbicide)
+3 possible forms
+Purpald
+2 possible forms
+Thiotetronic acid
+3 possible forms
+Ciclopirox (antifungal)
+2 possible forms
+N+
+O-
+SH
+N
+N
+SH
+I
+OH N
+N
+NH2 NH2
+OH
+OH
+N
+N
+N
+OH
+OH
+OH
+O
+Pyrithione
+(antibacterial)
+2 possible forms
+Iodothiouracil
+(thyroid inhibitor)
+2 possible forms
+Divicine
+3 possible forms
+Violuric acid (chelating
+agent)
+2 possible forms
+N
+N SH
+OH
+N
+NHNH
+NH
+Cl
+Cl OH
+N
+OOH
+OH OH
+N
+N N
+OH
+S
+NH2
+CH3
+2-Thiouracil
+(thyroid inhibitor)
+2 possible forms
+Guanoxabenz
+(antihypertensive)
+3 possible forms
+Citrazinic acid
+2 possible forms
+Methisazone (antiviral)
+2 possible forms
+N
+N
+H
+O
+NH2
+F
+S
+N
+NHS
+O O
+O NOH
+CH3
+N
+N
+NH
+NH
+NH
+NH
+NH2
+NH2
+CH3
+O OHOH
+Flucytosine
+(antifungal)
+2 possible forms
+Tenoxicam (anti-
+inflammatory, analgesic)
+2 possible forms
+Mitoguazone
+(antineoplastic)
+4 possible forms
+Anthralin (antipsoriatic)
+2 possible forms
+--- Page 113 ---
+Special Function Keys
+ ACD/ChemSketch User’s Guide 107
+12.3 Dictionary
+ACD/Dictionary is an add-in module, now included with all commercial copies of ACD/ChemSketch.
+It is extraordinarily useful at finding “chemicals” by their common names.
+ACD/Dictionary finds chemical structures according to their chemical name.  It contains over 48,000
+systematic and non-systematic names and their corresponding molecular structures.  The
+dictionary is searchable by both the full chemical name and name fragments.
+Although the many features of ACD/Dictionary are covered in the ACD/Dictionary User’s Guide, we
+introduce it briefly here.
+ On the right References toolbar, click on the Dictionary button 
+  to view the ACD/Dictionary
+dialog box:
+Note If you purchased ACD/ChemSketch but do not see the Dictionary button 
+  in
+the ChemSketch window when you are in Structure mode, please verify that you have
+correctly entered TWO registration numbers at the time of installation—one for
+ACD/ChemSketch, and one for the ACD/Dictionary add-in.
+Please refer to the ACD/Dictionary User’s Guide for more information!
+--- Page 114 ---
+Special Function Keys
+ ACD/ChemSketch User’s Guide 108
+12.4 ACD/Name Freeware Add-on—New to 5.0!
+ In version 5.0 now it’s possible to use ACD/Name Freeware add-on right in the ChemSketch
+Interface.  This extra functionality is available as a button on the top general toolbar:
+ 
+This tool is easy in use: draw the structure or structures to be named, click this button and the
+name for one structure or a mixture is inserted as a text string into the workspace.
+ Let’s try naming some examples.
+1. Using ChemSketch tools, draw the following structure:
+ 
+O
+OH
+N
+2. If there is more than one structure drawn in the workspace, select the above structure only.
+3. Click the Generate Name from Structure button 
+  or from the Tools menu choose
+Generate Name from Structure.  The name appears right below the drawn structure:
+ 
+4. Move the name string a little bit down by dragging it.
+5. Select the chlorine atom button 
+  and click once near the structure to draw HCl.
+6. Select both structures and click the Generate Name from Structure button again.  This time
+the name for a mixture is placed in the text box:
+
+--- Page 115 ---
+Special Function Keys
+ ACD/ChemSketch User’s Guide 109
+12.4.1 Limitations of ACD/Name Freeware
+ ACD/Name Freeware has the following limitations:
+• Structures to be named can contain no more than 50 atoms, including hydrogen.
+• Structures can only contain the elements H,C,N,P,O,S,F,Cl,Br,I,Li,Na,K in their common
+valences.
+• Structures can contain no more than 3 cycles.
+• The freeware version does not allow you to change the naming preferences.  It uses the
+preferences that correspond to the most preferable IUPAC names.
+Note For more information on the commercial version of ACD/Name software, which does
+not have these limitations, visit our Web site at
+http://www.acdlabs.com/products/name_lab/iupac/.
+--- Page 116 ---
+ ACD/ChemSketch User's Guide 110
+13. Goodies
+13.1 What are “Goodies”?
+What are "goodies"? They are additional buttons that extend the functionality of ChemSketch.  They
+are, actually, implemented as ACD/ChemBasic programs associated with the 22 new ChemSketch
+buttons.  ACD/ChemBasic is a special programming language that enables you to customize ACD
+software, and we think this is a great way to show off how useful it is—and at the same time make
+your ChemSketch even more versatile!
+Note that you do not need to know anything about ACD/ChemBasic (although, if you wish, you can
+learn it by using the Goodies' code as example).
+13.2 Where Can I Get Them?
+These helpful buttons are already included in most ChemSketch 4.5 installations.  To check if you
+already have them, look for all *.BAS files within your ChemSketch folder.  If you don’t find any, you
+can download Goodies from our Web site free of charge at
+http://www.acdlabs.com/products/chem_dsn_lab/goodies.html
+They are easy to install and to use.  Just follow the installation instructions provided on the Web
+page and enjoy these new ChemSketch features.
+Note that you can remove these new buttons from your ChemSketch toolbar at any time.
+Note ChemBasic Goodies buttons are only available when you are in Structure Mode.
+13.3 Goodies
+Below is the list of Goodies buttons that are available at the moment from our Web site:
+Button Function How to use
+Insert Page
+ Inserts blank pages at any place
+within your ChemSketch
+document.  Note that the usual
+way—through a Pages/New
+menu—adds a page to the end
+of document.
+• Go to the page before which you want to insert a blank
+page and click the Insert Page button.
+Clone Page
+ Clones current page (together
+with its contents) a given number
+of times—it is very useful for
+filling in the document with page
+templates, tables, titles, etc.
+New pages are added at the end
+of a document.
+1. Make the page which you wish to clone active.
+2. Click the Clone Page button.
+3. In the dialog box that appears specify the number of
+clones and click OK.
+--- Page 117 ---
+Goodies
+ ACD/ChemSketch User’s Guide 111
+Button Function How to use
+Move/ Copy
+Page
+Moves and copies pages—i.e.
+changes page order in your
+document.
+1. Go to the page which you wish to move or copy.
+2. Click the Move/Copy Page button.
+3. In the dialog box that appears type in number of the
+page after which you wish to place the current page and
+click OK.
+4. Select Yes in the message box which appears if you
+want to copy the current page.  Select No if you want to
+just move it.  Click Cancel to stop program execution.
+Delete
+Pages
+Deletes a range of pages at a
+time.
+1. Click the Delete Pages button.
+2. In the dialog box which appears type the sequence of
+pages to delete.
+3. You will be prompted about disabling Undo after
+program execution.  Choose OK if you wish to delete the
+pages.  Click Cancel to abort program execution.
+Annotate
+Document
+Annotates your documents based
+on the content of the leftmost top
+textbox on each page.  This is
+very convenient for managing
+large documents and
+presentations.
+1. Open or create a document.
+2. Click the Annotate Document button.
+3. After program execution click on the page counter from
+the bottom status bar to see page names.
+Sketch-to-
+VRML
+Converter
+Exports all the molecules in a
+current page into a VRML 2.0 file,
+which you may then view with
+Cosmo, GLView, or any other
+VRML browser.
+1. Draw structures which you wish to export in one page.
+2. Click the Sketch-To-VRML Converter button.
+3. Select OK in the Ready to export...  message box
+which appears (or Cancel to abort program).
+4. Type in the file name and path and click OK.  Note that if
+you have typed in the filename only, the program will
+place the resulting WRL file in the same directory with
+sk2vrml.bas.
+5. Specify the desired structure presentation by typing the
+corresponding letter in the next dialog box and click OK.
+SDF-to-
+Sketch
+Converter
+Imports the data (molecules,
+texts, etc.) from a file in MDL's
+SDF format into ChemSketch
+document.  Each record in the
+SDF file becomes a page.
+LIMITATION: no more than 100
+records may be imported
+(ChemSketch document may
+contain 100 pages  maximum).  If
+the SDF file contains more than
+100 records then you will be
+prompted about partial SDF
+conversion (and the number of
+successfully imported records).
+1. Click the SDF-To-Sketch Converter button.
+2. In the dialog box type in the full path and name (or
+mask—“*” and “?” are acceptable in the file-mask) of
+the SDF file which you want to import and click OK.  If
+you type in the filename without specifying the full path,
+the program will search your SDF file in ChemBasic
+program directory.  So, if you place the needed SDF file
+in the same directory with sdf2sk.bas then simply
+specify the file name without a path.  If you place the
+SDF file in ChemBasic’s program sub-directory then
+you need only  type in the subdirectory name.
+3. If searching the result contains more than 1 file, the
+program will suggest you select one, then will ask for
+the name of the data field containing text you want to
+display, along with the molecule.  Specify the field name
+and click OK.
+Document
+Browser
+Looks through the directories to
+find specified ChemSketch
+documents as well as to search
+ChemSketch documents for the
+text string without opening them.
+• Click this button and follow the instructions that
+appear in the messages.  This is a very useful tool for
+searching and previewing ChemSketch documents.
+∗
+--- Page 118 ---
+Goodies
+ ACD/ChemSketch User’s Guide 112
+Button Function How to use
+Table
+Wizard
+Creates tables or/and aligns
+objects according to a specified
+number of rows and columns
+To create a table and place the drawn objects into it:
+1. Click the Table Wizard button.
+2. You will be informed about the number of objects on
+the page and some suggestions on how to align them.
+Select Yes.
+3. Specify the number of rows and columns in the table.
+4. Then choose whether to create borders in the table.
+To create an empty table:
+• Run the Table Wizard with the blank page active.
+Or
+• Select No in the message box that suggests that you
+should align objects.
+Replace
+Element
+Replaces one kind of atoms with
+another kind of atoms.  This is
+very useful for drawing, for
+example, perfluorinated
+structures.
+Note that this can only be done with a single structure on
+the page.
+1. Draw or leave only one structure on the page and click
+this button.
+2. In the dialog box that appears specify the element
+which you want to be replaced and click OK.
+3. In the next dialog box specify an element that should
+replace the one specified before and click OK.
+Solution
+Calculator
+Calculates the weight of a
+compound required for preparing
+a solution of the user-defined
+volume and molar concentration.
+Note that program execution is possible only with a single
+structure on the page.
+1. Draw or leave one structure on the page and click this
+button.
+2. Specify the required molar concentration and solution
+volume in the dialog box.
+3. See the result in the message box that appears.
+Label
+Printer
+Quickly creates labels for
+chemicals and print them on the
+Avery Standard (45 template
+sheets included) or your own
+sheets
+1. Draw structures for which you want to create labels and
+click the Label Printer button.
+2. You can create labels for structures from the SDfile if
+you run this program with an empty active page.
+3. For more information see lprinter.txt provided in the
+Goodies directory.
+Peptide
+Builder
+Builds a 3D peptide structure
+from the amino acids sequence.
+• Refer to the pepbuild.sk2 file provided in the Goodies
+directory as a guide to using this button.
+Carbo-
+hydrate
+Builder
+Builds a structure from
+carbohydrate abbreviated names.
+• For information about how to work with this button
+refer to the sugarsk.txt file that you can find in the
+Goodies directory.
+Reorder
+Pages 
+Allows you to cut-and-paste or
+copy-and-paste a sequence of
+pages to a new position within
+the same document.
+1. Open the document within which you want to reorder
+the pages.
+2. Click this button and follow the instructions in the
+messages.
+--- Page 119 ---
+Goodies
+ ACD/ChemSketch User’s Guide 113
+Button Function How to use
+Rename
+Pages
+Changes the name of pages 1. Open the document.
+2. Click this button.
+3. Type in the number of a page you want to name and
+click OK.
+4. Type the name and click OK.
+5. The names of the pages are shown when you click on
+the “Page 1/1” button at the bottom of your ChemSketch
+window.
+Insert Page
+Numbers/
+Annotations
+Inserts page numbers or
+complex annotations in your
+document.  Note that annotation
+will be inserted in the bottom left
+corner of the page.
+1. Open or create a document.
+2. Click the Annotate Pages button
+3. Type in a page annotation template in dialog box that
+appears and click OK.
+Annotation template keys:
+∗ $P—inserts page numbers
+∗ $N—inserts pages names (that can be inserted using
+Rename Pages goody or using Pages/Rename
+command)
+You can also include any fixed text into your annotation
+template.
+For example:
+Template “$P” will insert page numbers
+Template “$N” will place page names in the bottom left
+corner of each page
+Template “Page $P” will insert “Page 1”, “Page 2”, etc.
+annotations
+Template: “Page $P: $N” will insert “Page 1: Page Name”,
+etc. Annotations.
+Template that does not contain any keys will insert fixed
+text for each page—you can, for example, sign all pages
+with your name.
+Create
+HTML
+Exports all the selected pages of
+a current document into an HTML
+file, which you may then view with
+your favorite Webbrowser.  Note:
+Requires ChemSketch 4.01 or
+higher.
+• All the details may be found in FillTmpHelp.doc file
+provided in the Goodies directory.
+Sketch-To-
+SDF
+Converter
+Exports all the structures from the
+current page or from the whole
+document into an SDfile.
+1. Open the page with the structures you want to export.
+2. Choose this button and choose what  you want to
+import—the current page or the whole document.  Click
+OK.
+3. Specify the name and the path for an SDfile.  Note that if
+you type in the filename only, the program will place the
+resulting SDfile in the same directory with expsdf.bas
+file.
+Explicit
+Hydrogens
+Explicitly shows hydrogens in the
+drawn structure(s). • Draw structure(s) on the page and click this button. Note: you can use standard ChemSketch command—
+Tools/Remove Explicit Hydrogens—to reverse this goody
+action.
+--- Page 120 ---
+Goodies
+ ACD/ChemSketch User’s Guide 114
+Button Function How to use
+Remove
+Spectator
+Ions (Desalt)
+An SDfile that contains one or
+more salt structure entries can be
+changed to a “one-molecule-per-
+entry” SDfile.  This button
+removes the smallest ion, either
+by FW or by number of atoms.
+For example, sodium acetate will
+have the sodium atom removed,
+and acetic acid will remain
+behind.  (Note:  the molecule left
+behind is put into neutral form.)
+1.Specify the name and the path for an SDfile.  Note that if
+you type in the filename only, the program will look for
+file in the Goodies directory.
+2. Then define a criterion for smallest part: mass or atom.
+3. The resultant SDfile will be saved in the same directory
+with the one you have specified under the newfile.sdf
+name.
+A special sample file, “salts.sdf” with 5 salts in it is placed
+in the Goodies directory for testing.
+Hint:  use the “Import SDF” Goody to double-check
+Newfile.sdf.
+Nucleic Acid
+Builder 
+Builds a 3D nucleic acid (DNA,
+RNA) structure (one or two
+chains) from your input
+sequence.
+• Click this button and follow the instructions from the
+messages.

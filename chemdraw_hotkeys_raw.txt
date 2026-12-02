@@ -1,0 +1,492 @@
+--- Page 68 ---
+LineWidth:0.0223in
+MarginWidth:0.222in
+HashSpacing:0.347in
+ChainAngle(degrees):120
+BondSpacing(%oflength):18
+AtomLabelFont:Arial
+AtomLabelSize:10pt
+CaptionFont:Arial
+CaptionSize:10pt
+DrawingArea(WidthxHeight):15intx20in
+PageSize:Letter
+Reduction(%):100
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 67of442
+--- Page 69 ---
+ShortcutsandHotkeys
+Therearethreetypesofhotkeys-atomhotkeys,bondhotkeysandgenerichotkeys.Atomhotkeysapplyanactiononan
+atomhotspotwhereasbondhotkeysapplyanactiononabondhotspotandgenerichotkeysapplyanactionwhilethe
+cursorisnotoveranyhotspot.Shortcutsareorganizedbythemenuonwhichthecommandisfound.
+Hotkeysapplyanactiontohotspotwhichcanbeanatomorabond.Withaselectiontool,mousingoveranatomorbond
+willselectitasahotspot.Thehotspotisnowindicatedasalightbluerectangleforbondsandalightbluecirclewitha
+greendotforatoms.Simplypressingthearrowkeysonamoleculemovesthehotspotfromatomtobondtoatomto
+bond.
+Oncloningamoleculeandpressing<tab>,thefocusmovestotheclonedmoleculeandonpressingEnter,anyatomor
+bondhotspotpresentinthebasemoleculeisactivatedintheclonedmolecule.Intheabsenceofanyhotspotonthebase
+molecule,anyarbitraryatomintheclonedmoleculebecomesanactivatehotspot.
+Foralistofmodifiedhotkeys,see"ModifiedHotkeys".
+Note:Hotkeysarecontextsensitive.
+Note:Thetablesbelowrefertothedefaultvalues.However,youcanmodifyhotkeysandnicknames.
+OnlaunchingChemDrawapplicationthe"HotkeysCheatSheet"isdisplayedbydefault.Ifyouchoosetocloseit,the
+"ShortcutsCheatSheet"isdisplayed.
+HotkeysCheatSheet
+TheChemDrawsamplefile'HotkeysCheatSheet'depictsalltheenhancedhotkeysandtheirfunctions.Toaccessthe
+HotkeysCheatSheet,gotoFile>OpenSamples>HotkeysCheatSheet.YoucanalsoaccesstheHotkeysCheat
+SheetviaHelp>HotkeysCheatSheet.
+AtomHotkeys
+Toapplyatomhotkeys,placeyourmouseoveranatomandpresstheappropriatekey.Forexample,placingyourmouse
+overanatomandpressing'1'willsproutasinglebondinlinearmode.
+Function Key
+Add atom label F f
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 68of442
+--- Page 70 ---
+Function Key
+Add atom label CF3 Shift+f
+Add atom label P p
+Add atom label Ph Shift+p
+Add atom label Ac Shift+a
+Add atom label H h
+Add atom label Br b
+Add atom label B Shift+b
+Add atom label I i
+Add atom label R r
+Add atom label K k
+Add atom label S s
+Add atom label Si Shift+s
+Add atom label Me m
+Add atom label N n or w
+Add atom label NO2 Shift+n
+Add atom label C c
+Add atom label Cl l or Shift+c
+Add atom label X x
+Add atom label O o or q
+Add atom label D d
+Add atom label Et e
+Add atom label CO2Me Shift+e
+Add atom label N3 Shift+z
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 69of442
+--- Page 71 ---
+Function Key
+Add atom label MgBr Shift+m
+Add atom label Li Shift+l
+AddatomlabelOMe Shift+o
+AddatomlabelFmoc Shift+q
+Add atom label Cbz Shift+h
+Add atom label Boc Shift+y
+Sprouts cyclopropane v
+Sprouts cyclobutane u
+Sprouts a sulfonyl group k
+Sprouts a t-Bu group at 90° angles Shift+k
+Add an attachment point . (period)
+Add an atom number ‘ (single quote)
+Add a negative charge -
+Add a positive charge +
+Sprouts a single bond to the existing hotspot as
+per the following:
+Onprimarycarbon,sproutsanormalsingle
+bondincyclicmode
+Onsecondaryortertiarycarbon,sproutsa
+longersinglebond
+0
+Sprouts a single bond in linear mode from the
+atom hotspot 1
+Sprouts a carbonyl/acetyl group to the existing
+hotspot depending on its nature
+Onaprimarycarbon:addsanacetylgroupto
+thehotspot
+Onasecondarycarbon:a“C=O”appearson
+2
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 70of442
+--- Page 72 ---
+Function Key
+thehotspot
+Onatertiary/aromaticcarbonhotspot:addsa
+C-Cbondandthenanacetyl
+Sprouts a phenyl group to the hotspot
+Onaprimarycarbonhotspot:sproutsa
+phenylgrouponthehotspot
+Onasecondaryortertiary/aromaticcarbon
+hotspot:addsaC-Cbondandthenaphenyl
+group
+3 or a
+Sprouts a wedged bonds to the atom hotspot
+Onaprimarycarbonhotspot:sproutsa
+wedgedbondandamethylgroup
+Onasecondarycarbonhotspot:addsa
+wedgedbond
+Onatertiarycarbon:addsawedgedbondina
+verticalfashion
+Onanaromaticcarbonhotspot:addsaC-C
+bondandthenawedgedbondandanother
+Megroup
+4
+Sprouts a hashed wedged bonds to the atom
+hotspot
+Onaprimarycarbonhotspot:sproutsa
+hashedwedgedbondandamethylgroup
+Onasecondarycarbonhotspot:addsa
+hashedwedgedbond
+Onatertiarycarbon:addsahashedwedged
+bondinaverticalfashion
+Onanaromaticcarbonhotspot:addsaC-C
+bondandthenahashedwedgedbondand
+anotherMegroup
+5
+Sprouts a cyclohexane on the hotspot
+Onaprimarycarbonhotspot:sproutsacyc-
+lohexane
+Onasecondarycarbonhotspot(cyc-
+lohexane):addsaspirocyclohexane
+Onatertiary/aromaticcarbonhotspot:addsa
+6
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 71of442
+--- Page 73 ---
+Function Key
+C-Cbondandthenacyclohexane
+Sprouts a cyclopentane on the hotspot
+Onaprimarycarbonhotspot:sproutsacyc-
+lopentane
+Onasecondarycarbonhotspot(cyc-
+lohexane):addsaspirocyclopentane
+Onatertiary/aromaticcarbonhotspot:addsa
+C-Cbondandthenacyclopentane
+7
+Sprouts a methylidene group on the hotspot
+Onaprimaryandsecondarycarbonhotspot:
+sproutsamethylidenegroup
+Onatertiary/aromaticcarbonhotspot:addsa
+C-Cbondandthenamethylidenegroup
+Note:Onatertiaryoraromaticcarbon,the
+valenceisonpurposeleftwrongtoaccom-
+modateforsomespecificheteroatom
+valencescases.Pressing[1]afterwillcreate
+a(E)doublebond,pressing[0]afterwillcre-
+atea(Z)doublebond.
+8
+Sprouts a dimethyl on the atom hotspot
+Onaprimarycarbon:addsadimethylgroup
+Onasecondarycarbon:addsagem-dimethyl
+groupwithcorrectangles
+Onatertiarycarbon:addsanisopropylgroup
+9
+Sprouts an alkyne group with the correct bond
+geometry z
+Fromanisolatedmetal(either"M"label,"Fe",
+"Pt","Pd","Ir"etc.):
+Sproutsacyclopentadienylringbelowthe
+metalandthehotspotremainsonthemetal.
+Onpressingthehotkeythesecondtime,it
+sproutsastaggeredcyclopentadienylabove
+themetal.
+Fromallsingly-connectedatomhotspotsother
+j
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 72of442
+--- Page 74 ---
+Function Key
+thanisolatedmetals:
+Sproutsacyclopentadienylligand,replacing
+thehotspotatomwithamulticenterattach-
+mentpointcenteredinthecyclopentadienyl
+ring.
+Fromanisolatedmetal(either"M"label,"Fe",
+"Pt","Pd","Ir"etc.):
+SproutsaphenylPiLigandperpendicularto
+thebondbelowthemetalandthehotspot
+remainsonthemetal.
+Onpressingthehotkeythesecondtime,it
+sproutsanotherphenylPiLigandabovethe
+metal.
+Fromallsingly-connectedatomhotspotsother
+thanisolatedmetals:
+SproutsaPhenylPiligand,replacingthehot-
+spotatomwithamulticenterattachmentpoint
+centeredinthePhenylPiligandring.Hotspot
+movestotheatomattheotherendofthe
+bond.
+Shift+j
+Display the Atom Properties dialog box / (slash) or ?
+Selecttheatomwithactivehotspot g
+Display the Choose Nickname dialog box = (equals)
+Openanatomlabeltextbox <Enter>
+Removeanatomlabel <Backspace> or <Delete>
+BondHotkeys
+Tomodifyabond,placeyourmouseoverthebondandselectakeylistedbelow.
+Function Key
+Change to single bond 1
+Change to dashed bond d
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 73of442
+--- Page 75 ---
+Function Key
+Change to double bond 2
+Change to dashed double bond Shift+d
+Changetobolddoublebond Shift+b
+Change to wavy bond y
+Change to triple bond 3
+Position a double bond to the left l
+Center a double bond c
+Change to bold bond b
+Position a double bond to the right r
+Change to wedged bond w
+Bring bond to front f
+Change to hashed bond Shift+h
+Open a bond properties text box / (slash) or ?
+Change to hashed-wedged bond h
+Select the bond with active hotspot g
+Fuse a benzene ring a
+Fuse a cyclopentadiene z
+Fuse a 4 membered ring 4
+Fuse 5 membered ring 5
+Fuse 6 membered ring 6
+Fuse 7 membered ring 7
+Fuse 8 membered ring 8
+Create chair form of cyclohexane with
+two different orientations 9 or 0
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 74of442
+--- Page 76 ---
+Thefollowingexampleillustratestheresultofapplyingthebondhotkeys4,6,8,a,z,5andv:
+GenericHotkeys(toolswitchinghotkeys)
+Generichotkeyseliminatetheneedofhavingtomodifythehotkeys.xmlfile.Whenthemouseisnotoveranatomorthe
+bond,youcanpressakeyonthekeyboardtoswitchbetweentools.Thekeytopressisindicatedbetweenbracketsin
+thetooltipwhenyoumouseoverthetoolbar.Thegenerichotkeysarecasesensitive,forexample,pressing[x]willselect
+thesinglebondtool,whilepressing[Shift+x]willselecttheacyclicchaintool.
+Followingisalistofgenerichotkeys:
+Function Key(s)
+Marquee Spacebar
+Solid Bond
+x
+Note:Alternatively,press[1]or[0]onatom
+Acyclic Chain Shift+x
+Text Tool
+t
+Note:Alternatively,press[Enter]onatom
+Brackets Shift+t
+Arrows e
+Chemical Symbols Shift+e
+Benzene
+j
+Note:Alternatively,press[3]or[a]onatom,[a]onbond
+Cyclopentadiene
+Shift+j
+Note:Alternatively,press[z]onbond
+Chromatography Tools g
+Orbitals Shift+g
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 75of442
+--- Page 77 ---
+ModifiedHotkeys
+Thehotkeysthathavebeenmodifiedorre-purposedarelistedinthetablebelow:
+Function Key(s)
+Re-purposed to SPROUT “phenyl” a
+Re-purposed to “O” q
+Re-purposed to GENERIC hotkey “Text Tool” t
+Re-purposed to GENERIC hotkey “Bracket Tool” Shift+t
+Re-purposed to SPROUT “methyl linear” 1
+Re-purposed to SPROUT “carbonyl” 2
+Re-purposed to SPROUT “phenyl” 3
+Re-purposed to SPROUT “wedged bond” 4
+Re-purposed to SPROUT “hashedwedged” 5
+Re-purposed to SPROUT “cyclohexyl” 6
+Re-purposed to SPROUT “methylidene” 8
+Re-purposedtoSPROUT“dimethyl” 9
+Re-purposed to SPROUT “methyl cyclic” 0
+Bondkey:Re-purposedtoFUSERING“4” 4
+DrawingReactionsUsingHotkeys
+Youcanusehotkeystofacilitatereactiondrawing.Whileanymoleculeoranyobjectisselected,holding"CTRL"and
+pressingarrows(right,left,upanddown)willaddanarrowandduplicatetheselectionontheothersideofthearrow.At
+thispoint,ifyoupressthe'Enter'keyandtheselectedfragmenthasonehetereoatom,anewhotspotissetonthehete-
+reoatom.Forexample,'OH'inthereactionshownbelow.
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 76of442
+--- Page 78 ---
+Iftheselectedfragmentcontainsmorethanoneheteroatomsthentheheteroatomfurthestfromthearrowhead(taking
+intoaccountarrowdirection)issetashotspot.
+Iftheselectedfragmentcontainsnoheteroatomsthentheatomfurthestfromthearrowhead(takingintoaccountarrow
+direction)issetashotspot.
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 77of442
+--- Page 79 ---
+Iftheselectedfragmentsarenotpartofareaction,onpressing'Enter'Key,thelasthotspot(ifany)isrememberedand
+set.Intheabsenceofanyknownlasthotspots,iftheselectedfragmenthashetereoatoms,theright-mosthetereoatom
+issetashotspot.Iftheselectedfragmentdoesnothavehetereoatoms,theright-mostatomissetashotspot.
+Shortcuts
+Shortcutsareorganizedbythemenuonwhichthecommandisfound.
+ShortcutsCheatSheet
+TheChemDrawsamplefile'ShortcutsCheatSheet'depictssomeenhancedshortcutsandtheirfunctions.Toaccess
+theShortcutsCheatSheet,gotoFile>OpenSamples>ShortcutsCheatSheet.YoucanalsoaccesstheShortcuts
+CheatSheetviaHelp>ShortcutsCheatSheet.
+Belowisalistofkeycombinationsforcommontasks.
+File
+Command KeyCombination
+Create a new document CTRL+n
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 78of442
+--- Page 80 ---
+Command KeyCombination
+Open a document CTRL+o
+Save a document CTRL+s
+Save a document as SHIFT+CTRL+s
+Print a document CTRL+p
+Page setup SHIFT+CTRL+p
+Close a document CTRL+w
+Exit ChemDraw ALT+F4
+Edit
+Command KeyCombination
+Cut CTRL+x
+Copy CTRL+c
+CopyasCDXML CTRL+d
+Paste CTRL+v
+Select all CTRL+a
+Undo CTRL+z
+Redo SHIFT+CTRL+z
+Repeat last command CTRL+y
+Clear Clear
+Copy as SMILES ALT+CTRL+c
+Copy as MOL V2000 text ALT+SHIFT+CTRL+o
+Copy as MOL text ALT+CTRL+o
+Paste as SMILES ALT+CTRL+p
+Paste as MOL/CDXML ALT+SHIFT +CTRL+p
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 79of442
+--- Page 81 ---
+View
+Command KeyCombination
+Actual size F5
+Reduce F8
+Magnify F7
+Fit to window F6
+Toggle ruler F11
+Toggle crosshair CTRL
+Object
+Command KeyCombination
+Toggle fixed length CTRL+l
+Toggle fixed angles CTRL+e
+Select multiple objects SHIFT+Click (with Lasso, Marquee, or Structure Per-
+spective tools)
+Group selected objects CTRL+g
+Ungroup objects SHIFT+CTRL+g
+Join selected objects CTRL+j
+Bring to front F2
+Send to back F3
+Rotate 180° horizontal SHIFT+CTRL+h
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 80of442
+--- Page 82 ---
+Command KeyCombination
+Rotate 180° vertical SHIFT+CTRL+v
+Rotateselectedobjectsby15degreesinthecounter
+clockwisedirectionaboutthecurrentrotationcenter ALT+UpArrow
+Rotateselectedobjectsby15degreesintheclockwisedir-
+ectionaboutthecurrentrotationcenter ALT+DownArrow
+Rotateselectedobjectsby1degreeinthecounterclock-
+wisedirectionaboutthecurrentrotationcenter ALT+LeftArrow
+Rotateselectedobjectsby1degreeintheclockwisedir-
+ectionaboutthecurrentrotationcenter ALT+RightArrow
+Rotateselectedobjectsby-12degreesalongthe"xrota-
+tionaxis" Shift+ALT+UpArrow
+Rotateselectedobjectsby+12degreesalongthe"xrota-
+tionaxis" Shift+ALT+DownArrow
+Rotateselectedobjectsby+12degreesalongthe"yrota-
+tionaxis" Shift+ALT+LeftArrow
+Rotateselectedobjectsby-12degreesalongthe"yrota-
+tionaxis" Shift+ALT+RightArrow
+Moveselectedobjectsupwardsby10points SHIFT+UpArrow
+Moveselectedobjectsdownwardsby10points SHIFT+DownArrow
+Moveselectedobjectsrightby10points SHIFT+RightArrow
+Moveselectedobjectsleftby10points SHIFT+LeftArrow
+Rotate... (opens Rotate Objects dialog) CTRL+r
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 81of442
+--- Page 83 ---
+Command KeyCombination
+Scale...(opens Scale Objects dialog) CTRL+k
+Scale structures up and down with the scaling center
+remaining unchanged CTRL+Drag
+Align left edges ALT+SHIFT +CTRL+l
+Align centers ALT+SHIFT +CTRL+c
+Align right edges ALT+SHIFT +CTRL+r
+Align top edges ALT+SHIFT+CTRL+t
+Align center towards top/bottom ALT+SHIFT+CTRL+m
+Align bottom edges ALT+SHIFT+CTRL+b
+Distributehorizontally ALT+SHIFT+CTRL+h
+Distributevertically ALT+SHIFT+CTRL+v
+Structure
+Command KeyCombination
+Clean up structure SHIFT+CTRL+k
+3D Clean Up SHIFT+CTRL+d
+Convert name to structure SHIFT+CTRL+n
+Convert structure to name ALT+CTRL+n
+ToggleAromaticDisplay ALT+k
+Structure Perspective ALT+d
+Text
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 82of442
+--- Page 84 ---
+Command KeyCombination
+Flush left SHIFT+CTRL+l
+Center SHIFT+CTRL+c
+Flush right SHIFT+CTRL+r
+Justified SHIFT+CTRL+j
+Automatic justification SHIFT+CTRL+m
+Plain CTRL+t
+Bold CTRL+b
+Italic CTRL+i
+Underline CTRL+u
+Formula CTRL+f
+Subscript selected character, or next
+character typed F9 (in a label)
+Superscript selected character, or
+next character typed F10 (in a label)
+Adds a degree sign (°) ALT+248 (in a label)
+Drawing
+Command KeyCombination
+Copy a selected object CTRL+Drag
+Copy a selected object
+(constrained to X and Y axes) SHIFT+CTRL+Drag
+Distort (limit resize to X or Y axis) SHIFT+Drag (with resize handle)
+Switch between the Lasso and Marquee operations while one of them is
+selected Press and hold the ALT Key.
+Change direction of a chain CTRL+Drag (with alkane chain tool)
+Change orientation of double bonds SHIFT+Click
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 83of442
+--- Page 85 ---
+Command KeyCombination
+(with saturated double-bond ring
+tools)
+Create resonance delocalized ring CTRL+Click (with ring tools except chairs)
+Remove a curve segment ALT+SHIFT+Click (with the pen tool)
+To move a hotspot within a fragment:
+Movethreebondsup
+Movethreebondsdown
+Movethreebondsright
+Movethreebondsleft
+Note:Theabovecommandsattempttomovethehotspotbythenumber
+ofbondsdescribed.Inpractice,therewillnotbeabond*exactly*three
+bondsup,down,leftorright.Theshortcutwillchoosetheatomattheend
+ofthebondthatisclosesttobeingthreebondsup,down,leftorright.
+SHIFT+Up Arrow
+SHIFT+Down Arrow
+SHIFT+Right Arrow
+SHIFT+Left Arrow
+Move the hotspot to nearest fragment above SHIFT+ALT+Up Arrow
+Move the hotspot to nearest fragment below SHIFT+ALT+Down Arrow
+Move the hotspot to nearest fragment on the right SHIFT+ALT+Right Arrow
+Move the hotspot to nearest fragment on the left SHIFT+ALT+Left Arrow
+Nicknames
+Ac Bz c-C7H13 cyclopropyl DPIPS i-C4H9
+Ad BOM c-C8H15 Cys DPTBS i-C5H11
+Ala Bs c-Hx Dan DTBMS i-Pr
+Alloc Bt C10H20 DEAE DTBS Ile
+Allyl Btm C10H21 DEIPS Et Im
+Am Bu Cbz DMIPS Fmoc Leu
+Arg Bzh cHx DMPM Gln Lys
+ChemDraw:UserGuide
+©1998-2024RevvitySignalsSoftware,Inc.Allrightsreserved. 84of442

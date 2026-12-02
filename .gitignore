@@ -1,0 +1,12 @@
+build/
+build_*/
+cmake-build-*/
+dist/
+_CPack_Packages/
+CMakeFiles/
+Testing/
+test_output/
+.DS_Store
+*.user
+*.mfd
+*.dmg
